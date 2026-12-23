@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+output/
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.srt
+.env
+.streamlit/secrets.toml
